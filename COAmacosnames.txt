@@ -232,7 +232,7 @@ YJC2QJQ0MN,WCCY9F-A0044,22327,CHS107992@chsys.org,Jodie Kanaday,jodie.kanaday@ch
 FVFLV4751WFV,WCCY9F-A0045,P101069,CHS803257@chsys.org,Sydney Escott,scescott@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,,
 MQQ310M7GG,WCCY9F-A0046,P101958,CHS300696@chsys.org,Jacqueline Gaddis,jacquelinegaddis@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
 LWCD9449JM,WCCY9F-A0047,P101957,CHS708252@chsys.org,Amr Hammouda,ayhammouda@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
-FVFL66FF1WFV,WCCY9F-A0048,,CHS707489@chsys.org,Kelly Muterspaw,kmmuterspaw@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,,
+FVFL66FF1WFV,WCCY9F-A0048,,CHS707489@chsys.org,Kelly Muterspaw,kmmuterspaw@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
 R9X12J439D,WCCY9F-A0049,P100879,Exam Room,Blue 5,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
 XN23T9NWJ1,WCCY9F-A0050,P100873,Exam Room,Blue 4,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
 GPYX6KDC27,WCCY9F-A0051,P100874,Exam Room,Blue 3,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
