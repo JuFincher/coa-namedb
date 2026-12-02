@@ -241,7 +241,7 @@ TTV00X05N2,WCCY9F-A0053,P101948,Exam Room,Green 3,jamf@childrensal.org,Cardiolog
 NNVFMHC52L,WCCY9F-A0054,P100878,Exam Room,Red 2,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
 M9TL9XWL7X,WCCY9F-A0055,P100872,Exam Room,Red 3,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
 HP2T5X2RHW,WCCY9F-A0056,0031504,pspatel,Priyanka Patel,pspatel@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
-CGXYDLV21D,WCCY9F-A0057,39588,CHS300599,William McMahon,wmcmahon@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,,
+CGXYDLV21D,WCCY9F-A0057,39588,CHS300599,William McMahon,wmcmahon@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
 KMF9N4VXCK,WCCY9F-A0058,0031514,kjerkins1,Kimberly Jerkins,kjerkins@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,,
 MRQ1NQGY6D,WCCY9F-A0059,29724,,,,Cardology,WIC,YES - UAB Computer,,,,Type1,
 X9W7CGFW9K,WCCY9F-A0060,29725,CHS537608@chsys.org,Anna Goode,agoode@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,Type1,
