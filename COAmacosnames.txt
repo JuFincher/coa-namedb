@@ -227,7 +227,7 @@ F6Y9Q9PCWQ,WCCY9F-A0039,22322,Cardio-WIC 39,9th Floor,jamf@childrensal.org,Cardi
 KG572X93PT,WCCY9F-A0040,P101934,Cardio-WIC 40,9th Floor,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type2,
 V7N296QQJH,WCCY9F-A0041,22324,Cardio-WIC 41,9th Floor,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type1,
 QM7WNJKHQL,WCCY9F-A0042,22325,Cardio-WIC 42,9th Floor,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type1,
-PX75T016P3,WCCY9F-A0043,22326,Cardio-WIC 43,9th Floor,jamf@childrensal.org,Cardiology,WIC,YES - UAB Computer,,,,Type1,
+PX75T016P3,WCCY9F-A0043,22326,CHS802924@chsys.org,Jasmine Washington,jwashington@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,Type1,
 YJC2QJQ0MN,WCCY9F-A0044,22327,CHS107992@chsys.org,Jodie Kanaday,jodie.kanaday@childrensal.org,Cardiology,WIC,YES - UAB Computer,,PRD,,Type1,
 FVFLV4751WFV,WCCY9F-A0045,P101069,CHS803257@chsys.org,Sydney Escott,scescott@uabmc.edu,Cardiology,WIC,YES - UAB Computer,,,,,
 MQQ310M7GG,WCCY9F-A0046,P101958,CHS300696@chsys.org,Jacqueline Gaddis,jacquelinegaddis@uabmc.edu,Cardiology,WIC,YES - UAB Computer,Enable,,,,
